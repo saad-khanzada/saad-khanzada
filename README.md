@@ -37,13 +37,31 @@ A document Q&A prototype that retrieves relevant PDF passages from Supabase befo
 
 [Read the case study →](https://saadkabeer.online/projects/rag-document-qa-agent) &nbsp; · &nbsp; [Explore the workflow](https://github.com/saad-khanzada/n8n-Automation-Projects/tree/main/AI-RAG-Agent)
 
-### 03 / Titanic Survival Classification
+### 03 / Gmail Automation Agent
+
+A chat-driven n8n agent that writes and sends email. It looks up the recipient in Google Contacts, drafts the message with Gemini, and sends it through Gmail.
+
+**n8n · Gemini · Gmail · Google Contacts**
+
+[Explore the workflow](https://github.com/saad-khanzada/n8n-Automation-Projects/tree/main/Gmail-Automation-Agent)
+
+### 04 / Titanic Survival Classification
 
 A Python classification project using preprocessing pipelines, cross-validation, model comparison, and held-out evaluation. Documents both the results and the selected model’s limitations.
 
 **Python · scikit-learn · Pandas · NumPy**
 
 [Read the case study →](https://saadkabeer.online/projects/titanic-survival-classification) &nbsp; · &nbsp; [Explore the notebook](https://github.com/saad-khanzada/machine-learning-projects/tree/main/titanic-survival-classification)
+
+---
+
+## Articles
+
+- [AI Lead Qualification: Let the Model Read, Let the Rules Decide](https://saadkabeer.online/articles/ai-lead-qualification-model-reads-rules-decide)
+- [Human-in-the-Loop Automation: When a Workflow Should Stop and Ask a Person](https://saadkabeer.online/articles/human-in-the-loop-automation)
+- [How to Automate New Lead Replies with n8n, Google Sheets and Gmail](https://saadkabeer.online/articles/automate-lead-replies-n8n-google-sheets-gmail)
+
+[Read all articles →](https://saadkabeer.online/articles)
 
 ---
 
@@ -55,13 +73,13 @@ n8n · REST APIs · Webhooks · Google Workspace integrations
 **Generative AI & retrieval**  
 Gemini · Structured outputs · Embeddings · RAG · Supabase pgvector
 
-**Machine learning**  
-Python · Pandas · NumPy · scikit-learn · Preprocessing · Model evaluation
+**Python & machine learning**  
+Python · Pandas · scikit-learn
 
 ---
 
 ### Let’s connect
 
-Open to junior AI/ML and AI automation roles, internships, and focused automation projects.
+Open to AI automation roles, internships, and projects.
 
-**[Explore All Projects →](https://saadkabeer.online)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/saad-kabeer-ai/)
+**[Explore All Projects →](https://saadkabeer.online)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/saad-kabeer-ai/) &nbsp; · &nbsp; [Email](mailto:saadkabeer.ai@gmail.com) &nbsp; · &nbsp; [All links](https://links.saadkabeer.online)
