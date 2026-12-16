@@ -1,8 +1,15 @@
-<a href="https://saadkabeer.online"><img src="./assets/banner.svg" alt="Saad Kabeer — AI Automation, RAG, and Machine Learning" width="1200"></a>
+<a href="https://saadkabeer.online">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/banner-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/banner-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" alt="Saad Kabeer, AI Automation Engineer. Practical AI automation, built and explained. Explore projects at saadkabeer.online" width="1200">
+  </picture>
+</a>
 
-### AI Automation · RAG · Machine Learning
+### AI Automation Engineer
 
-I build AI-assisted workflows, document Q&A systems, and machine learning projects using **Python, n8n, Gemini, and Supabase**. My work focuses on input validation, retrieval, and handling failures clearly.
+I build practical AI automations with **n8n, Gemini, Supabase, and Python**: lead qualification, follow-ups, CRM updates, and document Q&A. My work focuses on validation, clear rules, and human review for the cases automation should not guess.
 
 BS Computer Science student · Islamabad, Pakistan
 
